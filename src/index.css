@@ -17,19 +17,26 @@ body {
   margin: 0 auto;
 }
 
-header {
+.app-header {
+  grid-area: app-header;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 1.125em;
+  justify-content: space-between;
+  padding: 0.8rem 1rem;
+  background-color: #fff;
+  border-bottom: 1px solid #e5e5e5;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
-header h1 {
+.app-header h1 {
   font-size: 1.25rem;
   font-weight: 700;
 }
 
-header nav ul li a {
+.app-header nav ul li a {
   transition: color 0.3s ease;
   color: #333;
   font-size: 1rem;
