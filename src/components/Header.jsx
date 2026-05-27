@@ -6,7 +6,7 @@ export default function Header() {
             <h1>#DIMBA</h1>
             <nav>
                 <ul>
-
+                    <li><Link to="/">Home</Link></li>
                 </ul>
             </nav>
         </header>
